@@ -79,8 +79,6 @@ hf download unsloth/Qwen3.8-27B-GGUF \
 
 ## MiniMax-H3-Image low-VRAM Heretic IQ3_S and BF16 vision projector
 
-Both public and private MiniMax-H3-Image templates use these files via `HF_MODEL_LVRAM_FILE1/2` at 32 GiB VRAM or below (`VRAM_THRESHOLD=32`). The model and projector are stored together in `models/LLM/Qwen3.8`. Select both files in your llama.cpp loader for image input.
-
 ### Heretic 27B RCO IQ3_S
 
 ```bash
