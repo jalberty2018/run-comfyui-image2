@@ -336,31 +336,31 @@ WORKFLOW10=https://provisioning.rozenlaan.site/image2/Krea-2-turbo-i2i-2-referen
 WORKFLOW11=https://provisioning.rozenlaan.site/image2/Krea-2-turbo-references-pod.json
 ```
 
-## SenseNova U1.5
+## SenseNova U1.6
 
-### Public Final BF16 + optional 8-step LoRA
+### Public BF16 + optional 8-step LoRA
 
 ```bash
-HF_MODEL_CHECKPOINTS1=t8star/SenseNova-U1.5-Comfy
-HF_MODEL_CHECKPOINTS_FILENAME1=SenseNova-U1.5-8B-MoT-BF16-T8.safetensors
-HF_MODEL_LORA1=t8star/SenseNova-U1.5-Comfy
-HF_MODEL_LORA_FILENAME1=SenseNova-U1.5-8B-MoT-LoRA-8step-ComfyUI.safetensors
-WORKFLOW1=https://raw.githubusercontent.com/T8mars/Comfyui-SenseNova-U1.5-Wrapper-T8/main/examples/core_t2i_workflow.json
-WORKFLOW2=https://provisioning.rozenlaan.site/image2/sensenova-i2v-pod.json
+HF_MODEL_CHECKPOINTS1=Comfy-Org/SenseNova-U1
+HF_MODEL_CHECKPOINTS_FILENAME1=checkpoints/sensenova_u1.6_8b_mot_bf16.safetensors
+HF_MODEL_LORA1=Comfy-Org/SenseNova-U1
+HF_MODEL_LORA_FILENAME1=loras/sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors
+WORKFLOW1=https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_sensenova_u16_t2i.json
+WORKFLOW2=https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_sensenova_u16_image_edit.json
 ```
 
-### Private Final BF16 + optional 8-step LoRA
+### Private BF16 + optional 8-step LoRA
 
 ```bash
 HF_TOKEN={{ RUNPOD_SECRET_HF_TOKEN_WRITE }}
 PASSWORD={{ RUNPOD_SECRET_CODE-SERVER-NEW }}
 CIVITAI_TOKEN={{ RUNPOD_SECRET_CivitAI_API_KEY }}
-HF_MODEL_CHECKPOINTS1=t8star/SenseNova-U1.5-Comfy
-HF_MODEL_CHECKPOINTS_FILENAME1=SenseNova-U1.5-8B-MoT-BF16-T8.safetensors
-HF_MODEL_LORA1=t8star/SenseNova-U1.5-Comfy
-HF_MODEL_LORA_FILENAME1=SenseNova-U1.5-8B-MoT-LoRA-8step-ComfyUI.safetensors
-WORKFLOW1=https://raw.githubusercontent.com/T8mars/Comfyui-SenseNova-U1.5-Wrapper-T8/main/examples/core_t2i_workflow.json
-WORKFLOW2=https://provisioning.rozenlaan.site/image2/sensenova-i2v-pod.json
+HF_MODEL_CHECKPOINTS1=Comfy-Org/SenseNova-U1
+HF_MODEL_CHECKPOINTS_FILENAME1=checkpoints/sensenova_u1.6_8b_mot_bf16.safetensors
+HF_MODEL_LORA1=Comfy-Org/SenseNova-U1
+HF_MODEL_LORA_FILENAME1=loras/sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors
+WORKFLOW1=https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_sensenova_u16_t2i.json
+WORKFLOW2=https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_sensenova_u16_image_edit.json
 ```
 
 ## Qwen-Image 2.1
