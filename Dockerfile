@@ -195,15 +195,15 @@ RUN --mount=type=cache,target=/root/.cache/pip \
     -r ComfyUI-Omnichar/requirements.txt \
     -r comfyui-model-linker/requirements.txt
 
+# Rebuild docs if DOCREBUILD is set
+# Reclone if clonebust is set
+ARG DOCREBUILD
+RUN echo "Rebuilding documentation and scripts: ${DOCREBUILD}"
+
 # Add settings for lora manager 
 WORKDIR /ComfyUI/custom_nodes/ComfyUI-Lora-Manager
 COPY --chmod=644 /configuration/lora-manager-settings.json settings.json.template
 COPY --chmod=644 configuration/lora-manager-settings.json /lora-manager-settings.json
-
-# Rebuild docs if DOCREBUILD is set
-# Reclone if clonebust is set
-ARG DOCREBUILD
-RUN echo "Rebuilding documentation: ${DOCREBUILD}"
 
 # Set Working Directory
 WORKDIR /

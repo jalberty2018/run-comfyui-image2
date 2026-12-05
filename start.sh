@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Build tag
-export BUILD_TAG=01122026
+export BUILD_TAG=05122026
 
 # Generate a fresh identifier for this script execution, including container restarts.
 echo "▶️ Pod run-comfyui-image2 started"
@@ -101,7 +101,6 @@ fi
 # Move necessary files to workspace
 if [[ ( "$HAS_GPU" -eq 1 || "$HAS_GPU_RUNPOD" -eq 1 ) && "$HAS_CUDA" -eq 1 ]]; then
 	echo "ℹ️ [Moving necessary files to workspace] enabling Start/Stop/Restart pod without data loss."
-	echo "ℹ️ This takes some time depending on hardware used, even longer if the volume is encrypted."
 	
 	for script in comfyui-on-workspace.sh files-on-workspace.sh test-on-workspace.sh docs-on-workspace.sh; do
 	    if [ -f "/$script" ]; then
