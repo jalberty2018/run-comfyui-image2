@@ -74,6 +74,7 @@ HF_MODEL_LVRAM_FILE_DIR2=models/LLM/Qwen3.8
 WORKFLOW1=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-i2i-pod.json
 WORKFLOW2=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-t2i-pod.json
 WORKFLOW3=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-character-sheet-pod.json
+WORKFLOW4=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-i2i-pod-encrypt.json
 ```
 
 ### Private Pruned INT8 ConvRot + FP16 VAE
@@ -106,6 +107,7 @@ HF_MODEL_LVRAM_FILE_DIR2=models/LLM/Qwen3.8
 WORKFLOW1=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-i2i-pod.json
 WORKFLOW2=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-t2i-pod.json
 WORKFLOW3=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-character-sheet-pod.json
+WORKFLOW4=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-i2i-pod-encrypt.json
 ```
 
 ## P-H3-Image
