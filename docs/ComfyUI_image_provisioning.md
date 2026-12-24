@@ -1,5 +1,9 @@
 # 📦 Manual setup guide
 
+## Ideogram 4.6
+
+- [Ideogram 4.6](provisioning/hf_ideogram_4_6.md)
+
 ## FLUX 3 Image Klein
 
 - [FLUX 3 Image Klein](provisioning/hf_flux_3_klein.md)

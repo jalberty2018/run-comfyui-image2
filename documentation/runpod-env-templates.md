@@ -1,5 +1,57 @@
 # Environment variables templates
 
+## Ideogram 4.6
+
+### Public INT8 ConvRot + Magic Prompt LoRA
+
+```bash
+HF_MODEL_DIFFUSION_MODELS1=ideogram-ai/Ideogram-4.6-dev-Comfy
+HF_MODEL_DIFFUSION_MODELS_FILENAME1=diffusion_models/ideogram_4.6_int8_convrot.safetensors
+HF_MODEL_TEXT_ENCODERS1=Comfy-Org/Qwen3-VL
+HF_MODEL_TEXT_ENCODERS_FILENAME1=text_encoders/qwen3vl_8b_int8_convrot.safetensors
+HF_MODEL_LORA1=ideogram-ai/Ideogram-4.6-dev-Comfy
+HF_MODEL_LORA_FILENAME1=loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors
+HF_MODEL_VAE1=ideogram-ai/Ideogram-4.6-dev-Comfy
+HF_MODEL_VAE_FILENAME1=vae/flux2-vae.safetensors
+WORKFLOW1=https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_text_to_image.json
+WORKFLOW2=https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit.json
+```
+
+### Private INT8 ConvRot + Magic Prompt LoRA
+
+```bash
+HF_TOKEN={{ RUNPOD_SECRET_HF_TOKEN_WRITE }}
+PASSWORD={{ RUNPOD_SECRET_CODE-SERVER-NEW }}
+CIVITAI_TOKEN={{ RUNPOD_SECRET_CivitAI_API_KEY }}
+HF_MODEL_DIFFUSION_MODELS1=ideogram-ai/Ideogram-4.6-dev-Comfy
+HF_MODEL_DIFFUSION_MODELS_FILENAME1=diffusion_models/ideogram_4.6_int8_convrot.safetensors
+HF_MODEL_TEXT_ENCODERS1=Comfy-Org/Qwen3-VL
+HF_MODEL_TEXT_ENCODERS_FILENAME1=text_encoders/qwen3vl_8b_int8_convrot.safetensors
+HF_MODEL_LORA1=ideogram-ai/Ideogram-4.6-dev-Comfy
+HF_MODEL_LORA_FILENAME1=loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors
+HF_MODEL_LORA2=ostris/ideogram_4_turbotime_lora
+HF_MODEL_LORA_FILENAME2=ideogram_4_turbotime_v1.safetensors
+HF_MODEL_VAE1=ideogram-ai/Ideogram-4.6-dev-Comfy
+HF_MODEL_VAE_FILENAME1=vae/flux2-vae.safetensors
+WORKFLOW1=https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_text_to_image.json
+WORKFLOW2=https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit.json
+```
+
+### Private INT8 ConvRot + DeepNeuralNerd Heretic BF16 text encoder
+
+```bash
+HF_TOKEN={{ RUNPOD_SECRET_HF_TOKEN_WRITE }}
+PASSWORD={{ RUNPOD_SECRET_CODE-SERVER-NEW }}
+CIVITAI_TOKEN={{ RUNPOD_SECRET_CivitAI_API_KEY }}
+HF_MODEL_DIFFUSION_MODELS1=ideogram-ai/Ideogram-4.6-dev-Comfy
+HF_MODEL_DIFFUSION_MODELS_FILENAME1=diffusion_models/ideogram_4.6_int8_convrot.safetensors
+HF_MODEL_TEXT_ENCODERS1=DeepNeuralNerd/qwen3-vl-8b-uncensored-v2-ideogram-4.6-magic-prompt-heretic-ara-bf16
+HF_MODEL_TEXT_ENCODERS_FILENAME1="qwen3_vl_8b_instruct_uncensored_v2-Magic Prompter-Heretic-bf16.safetensors"
+HF_MODEL_VAE1=ideogram-ai/Ideogram-4.6-dev-Comfy
+HF_MODEL_VAE_FILENAME1=vae/flux2-vae.safetensors
+WORKFLOW1=https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit.json
+```
+
 ## FLUX 3 Image Klein
 
 ### Public Base + Distilled INT8 ConvRot
@@ -71,10 +123,12 @@ HF_MODEL_LVRAM_FILE_DIR1=models/LLM/Qwen3.8
 HF_MODEL_LVRAM_FILE2=reifnir/Qwen3.8-27B-heretic-GGUF
 HF_MODEL_LVRAM_FILE_FILENAME2=mmproj-Qwen3.8-27B-heretic-BF16.gguf
 HF_MODEL_LVRAM_FILE_DIR2=models/LLM/Qwen3.8
+HF_MODEL_LORA1=vrgamedevgirl84/minimaxh3_image_Enhancer
+HF_MODEL_LORA_FILENAME1=minimaxh3_image_Enhancer_20.safetensors
 WORKFLOW1=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-i2i-pod.json
 WORKFLOW2=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-t2i-pod.json
 WORKFLOW3=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-character-sheet-pod.json
-WORKFLOW4=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-i2i-pod-encrypt.json
+WORKFLOW4=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-i2i-encrypt-pod.json
 ```
 
 ### Private Pruned INT8 ConvRot + FP16 VAE
@@ -104,10 +158,30 @@ HF_MODEL_LVRAM_FILE_DIR1=models/LLM/Qwen3.8
 HF_MODEL_LVRAM_FILE2=reifnir/Qwen3.8-27B-heretic-GGUF
 HF_MODEL_LVRAM_FILE_FILENAME2=mmproj-Qwen3.8-27B-heretic-BF16.gguf
 HF_MODEL_LVRAM_FILE_DIR2=models/LLM/Qwen3.8
+HF_MODEL_LORA1=vrgamedevgirl84/minimaxh3_image_Enhancer
+HF_MODEL_LORA_FILENAME1=minimaxh3_image_Enhancer_20.safetensors
 WORKFLOW1=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-i2i-pod.json
 WORKFLOW2=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-t2i-pod.json
 WORKFLOW3=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-character-sheet-pod.json
-WORKFLOW4=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-i2i-pod-encrypt.json
+WORKFLOW4=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-i2i-encrypt-pod.json
+```
+
+```bash
+HF_TOKEN={{ RUNPOD_SECRET_HF_TOKEN_WRITE }}
+PASSWORD={{ RUNPOD_SECRET_CODE-SERVER-NEW }}
+CIVITAI_TOKEN={{ RUNPOD_SECRET_CivitAI_API_KEY }}
+VRAM_THRESHOLD=32
+HF_MODEL_DIFFUSION_MODELS1=LS110824/minimax
+HF_MODEL_DIFFUSION_MODELS_FILENAME1=minimax_h3_image_pruned_int8_convrot.safetensors
+HF_MODEL_TEXT_ENCODERS1=ethanfel/Qwen3-VL-32B-Ultra-Heretic-MiniMax-H3-ComfyUI-INT8-ConvRot
+HF_MODEL_TEXT_ENCODERS_FILENAME1=qwen3vl_32b_h3_ultra_uncensored_heretic_int8_convrot.safetensors
+HF_MODEL_VAE1=Comfy-Org/MiniMax-H3-Image
+HF_MODEL_VAE_FILENAME1=vae/minimax_h3_image_vae_fp16.safetensors
+HF_MODEL_VAE_APPROX1=Kijai/MiniMax-H3-TAE
+HF_MODEL_VAE_APPROX_FILENAME1=vae_approx/taeh3.safetensors
+HF_MODEL_LORA1=vrgamedevgirl84/minimaxh3_image_Enhancer
+HF_MODEL_LORA_FILENAME1=minimaxh3_image_Enhancer_20.safetensors
+WORKFLOW1=https://provisioning.rozenlaan.site/image2/image-minimax-h3-image-character-sheet-pod.json
 ```
 
 ## P-H3-Image
