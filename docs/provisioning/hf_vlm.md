@@ -1,6 +1,7 @@
 # Manual provisioning for llama.cpp VLM and test models
 
 - [`theresa00l/Qwen3.8-27B-Uncensored-FP8-Q4_K_M-GGUF`](https://huggingface.co/theresa00l/Qwen3.8-27B-Uncensored-FP8-Q4_K_M-GGUF)
+- [aimeri/Qwen4-35B-A3B-heretic-uncensored-GGUF](https://huggingface.co/aimeri/Qwen4-35B-A3B-heretic-uncensored-GGUF)
 - [`unsloth/Qwen3.8-27B-GGUF`](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF)
 - [`reifnir/Qwen3.8-27B-heretic-GGUF`](https://huggingface.co/reifnir/Qwen3.8-27B-heretic-GGUF)
 - [`TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF`](https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF)
@@ -61,9 +62,33 @@ hf download Qwen/Qwen3-VL-8B-Instruct-GGUF \
   --local-dir /workspace/ComfyUI/models/LLM/Krea-VLM-Heretic
 ```
 
-## Qwen VLM language model used for Mininimax H3
+## Qwen4 Heretic Uncensored VLM used for minimax-H3
 
-- This model is not specific designed for minimax.
+### HVRAM Q5_K_M
+
+```bash
+hf download aimeri/Qwen4-35B-A3B-heretic-uncensored-GGUF \
+  Qwen4-35B-A3B-heretic-uncensored-Q5_K_M.gguf \
+  --local-dir /workspace/ComfyUI/models/LLM/Qwen4
+```
+
+### LVRAM IQ4_XS
+
+```bash
+hf download aimeri/Qwen4-35B-A3B-heretic-uncensored-GGUF \
+  Qwen4-35B-A3B-heretic-uncensored-IQ4_XS.gguf \
+  --local-dir /workspace/ComfyUI/models/LLM/Qwen4
+```
+
+### BF16 vision projector (shared by both quantizations)
+
+```bash
+hf download aimeri/Qwen4-35B-A3B-heretic-uncensored-GGUF \
+  mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf \
+  --local-dir /workspace/ComfyUI/models/LLM/Qwen4
+```
+
+## Qwen VLM language model used for Mininimax H3
 
 ```bash
 hf download theresa00l/Qwen3.8-27B-Uncensored-FP8-Q4_K_M-GGUF \

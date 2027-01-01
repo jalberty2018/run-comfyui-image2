@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.7
 # run-comfyui-image2
-FROM ls250824/comfyui-runtime3:24122026
+FROM ls250824/comfyui-runtime3:27122026
 
 ENV QWEN_IMAGE_LLAMA_SERVER=/opt/llama.cpp/bin/llama-server
 

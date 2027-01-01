@@ -3,13 +3,10 @@ import shutil
 import subprocess
 from pathlib import Path
 
-# See docs/provisioning/hf_qwen_image_2_1.md for download information
-
 NATIVE_ROOT = Path("/opt/llama.cpp").resolve()
 COMFYUI_ROOT = Path("/workspace/ComfyUI")
-MODEL_DIR = COMFYUI_ROOT / "models/LLM/Qwen-Image-2.1-PE-I2I-Heretic-GGUF"
-DEFAULT_MODEL = MODEL_DIR / "pe_i2i_heretic-Q8_0.gguf"
-DEFAULT_MMPROJ = MODEL_DIR / "pe_i2i_heretic.mmproj-bf16.gguf"
+DEFAULT_MODEL = COMFYUI_ROOT / "models/LLM/Qwen4/Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf"
+DEFAULT_MMPROJ = COMFYUI_ROOT / "models/LLM/Qwen4/mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf"
 DEFAULT_IMAGE = COMFYUI_ROOT / "input/example.png"
 
 def require_file(variable: str, default: Path, description: str) -> Path:
@@ -32,8 +29,8 @@ assert llama_mtmd_cli.is_relative_to(NATIVE_ROOT), (
     f"Unexpected llama-mtmd-cli installation: {llama_mtmd_cli}"
 )
 
-model = require_file("LLAMA_CPP_MINIMAX_MODEL", DEFAULT_MODEL, "Qwen Image 2.1 I2I Q8_0 GGUF model")
-mmproj = require_file("LLAMA_CPP_MINIMAX_MMPROJ", DEFAULT_MMPROJ, "Qwen Image 2.1 I2I BF16 MMProj")
+model = require_file("LLAMA_CPP_MINIMAX_MODEL", DEFAULT_MODEL, "Qwen GGUF model")
+mmproj = require_file("LLAMA_CPP_MINIMAX_MMPROJ", DEFAULT_MMPROJ, "MMProj GGUF model")
 image = require_file("LLAMA_CPP_MINIMAX_IMAGE", DEFAULT_IMAGE, "Test image")
 
 print("llama-mtmd-cli:", llama_mtmd_cli)
